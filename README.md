@@ -64,9 +64,8 @@ Workspace coordination with the retired sync protocol's replacements:
 reporting status.
 
 ### canopy-capabilities
-Orientation map for "what can I do here?": capabilities, starter automation
-ideas, and how to discover the live tool surface without trusting a static
-list.
+Pointer to the skill embedded in the binary: run `canopy skill`. It carries
+the protocol and the capability map, always matching the installed version.
 
 ### canopy-graph-design
 Design multi-step processes as reusable Canopy graphs: the tagged `<spec>`
@@ -80,20 +79,18 @@ graph patterns, and the MCP tool playbook.
 Bound to their CLI; installed automatically during Canopy setup only if the
 binary is available.
 
-### texforge
-CLI to compile LaTeX documents to PDF without TeX Live, MiKTeX, or external
-dependencies. Uses tectonic as the internal engine. Requires `texforge`.
+### letria
+Pointer to the skill embedded in Letria (formerly TeXForge), the LaTeX to PDF
+compiler: run `letria skill`. Requires `letria`.
 
 ### demostage
 CLI for making terminal demos as reproducible code. Capture, record, export
 to gif/mp4. Requires `demo`.
 
 ```bash
-# Manual installation of a single skill
-npx skills add https://github.com/UniverLab/skills --skill texforge
-
-# Or copy directly
-cp -r skills/texforge ~/.agents/skills/
+# A tool skill lives in its binary; these directories only point to it
+letria skill
+canopy skill
 ```
 
 ---

@@ -36,8 +36,8 @@ requires = "canopy"
 
 # Tool skills — bound to their CLI
 
-[skills.texforge]
-requires = "texforge"
+[skills.letria]
+requires = "letria"
 
 [skills.demostage]
 requires = "demo"
